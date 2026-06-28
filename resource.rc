@@ -1,0 +1,5 @@
+// resource.rc
+#include <windows.h>
+
+// Embed application icon (IDI_ICON1 is 1)
+1 ICON "app-icon.ico"
